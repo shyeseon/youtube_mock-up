@@ -3,9 +3,397 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=\, initial-scale=1.0">
-    <title>Document</title>
+    <title>youtube_mock-up_sje</title>
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+    <link rel="stylesheet" href="styles/video.css">
 </head>
 <body>
-    
+    <header class="header">
+        <div class="left-section">
+            <img class="hamburger-menu" src="assets/icons/hamburger-menu.svg">
+            <img class="youtube-logo" src="assets/icons/youtube-logo.svg">
+        </div>
+        <div class="middle-section">
+            <input class="search-bar" type="text" placeholder="Search">
+            <button class="search-button">
+                <img class="search-icon" src="assets/icons/search.svg">
+                <div class="tooltip">Search</div>
+            </button>
+            <button class="voice-search-button">
+                <img class="voice-search-icon" src="assets/icons/voice-search-icon.svg">
+                <div class="tooltip">Voice-search</div>
+            </button>
+        </div>
+        <div class="right-section">
+            <div class="upload-icon-container">
+                <img class="upload-icon" src="assets/icons/upload.svg">
+                <div class="tooltip">Create</div>
+            </div>
+            <img class="youtube-apps-icon" src="assets/icons/youtube-apps.svg">
+            <div class="notifications-icon-container">
+                <img class="notifications-icon" src="assets/icons/notifications.svg">
+                <div class="notifications-count">1</div>
+            </div>
+            <img class="profile-picture" src="assets/images/avatars/avatar-1.png">
+        </div>
+    </header>
+    <div class="sidebar">
+        <div class="sidebar-link">
+            <img src="assets/icons/home.svg">
+            <div>Home</div>
+        </div>
+        <div class="sidebar-link">
+            <img src="assets/icons/explore.svg">
+            <div>Explore</div>
+        </div>
+        <div class="sidebar-link">
+            <img src="assets/icons/subscriptions.svg">
+            <div>Subscriptions</div>
+        </div>
+        <div class="sidebar-link">
+            <img src="assets/icons/originals.svg">
+            <div>Originals</div>
+        </div>
+        <div class="sidebar-link">
+            <img src="assets/icons/youtube-music.svg">
+            <div>Youtube Music</div>
+        </div>
+        <div class="sidebar-link">
+            <img src="assets/icons/library.svg">
+            <div>Library</div>
+        </div>
+    </div>
+    <main>
+        <section class="video-grid"> <!-- 전체 비디오 그리드 구역 -->
+            <div class="video-preview"> <!-- 비디오 프리뷰 영역 -->
+                <div class="thumbnail-row"> <!-- 썸네일 열 영역 -->
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/h2NvQI3kY6U/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCWfj_RtWsMYYwwKAGl4kWbJawMdg">
+                    <div class="video-time">33:43</div>
+                </div>
+                <div class="video-info-grid"> <!-- 비디오 정보 영역 -->
+                    <div class="video-author"> <!-- 비디오 채널 이미지 영역 -->
+                        <img class="profile-picture" src="https://yt3.ggpht.com/Kaq0NtwTAlVRykUt0UEYRErTrTalRM86AjKob4uHJGj4JyHuSXhbOEgnZgK1ra5T2W4aSFqj7yI=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info"> <!-- 비디오 정보 영역(타이틀/채널명/조회수/올린날)-->
+                        <p class="video-title">[#시트콤모음집] 순풍 최고의 사고뭉치🔥 얄밉지만 귀여운 말괄량이 미달이🎀 레전드 에피소드 모음 1탄.zip #순풍산부인과</p>
+                        <div class="video-author">
+                            <p>SBS 옛날 예능 - 빽능</p>
+                        </div>
+                        <div class="video-stats"> <!-- 비디오 상태 영역 -->
+                            <p>조회수 4.2만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>8개월 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor"> <!-- 더보기 버튼 svg(벡터 기반 그래픽)으로 구성 -->
+                        <!--ViewBox : 어떤 좌표계에서 그려지는지 정의 ViewBox= " minX minY width height"-->
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/BBwebl3ATCU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAoN-e7Fc-uED_f8n62wqTx_lNODg">
+                    <div class="video-time">23:08</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/uIOJbwYhp8LR_aPhQ0RaFzQJhGZ6sbMJNQ7DS4tDMEAWlAcCZDhYCHVnwZZX2VESs6kJq1TZQCU=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">제주도에서 환승연애 8화 보기..💢 (제주도 동쪽 추천 코스 🏝️💕)</p>
+                        <div class="video-author">
+                            <p>나연 nayeon</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 2.2천회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>2일 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/mOXKXGRrZuw/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDJYC1xNV1UP1QUhfbO52WvRv_Gpg">
+                    <div class="video-time">8:01</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/Qo7_Yau03WvxG_TX5Q799li5ERWWQrLWegMd0JS3wC-gn5YntGbeRMQUwC_dQAookJhhOSrXpA=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">단발로 잘랐도아😍l 머리 자르자 마자 어려짐</p>
+                        <div class="video-author">
+                            <p>또또도아 </p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 14만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>4개월 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/ppmuheyBItQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDktu1Ib7-G1b7awj4aDHyQSsJmvg">
+                    <div class="video-time">20:14</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/ytc/AIdro_ny3_7x7wGswXASawBIme4eazHVZAFR_3Dt-gw6p_zBu9c=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">웃으면 안되는 고독한 인터뷰</p>
+                        <div class="video-author">
+                            <p>유병재</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 48만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>1일 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/UU4dIvQJSbI/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBI59_8GvzxBDRwzylHgEzFPo0CDQ">
+                    <div class="video-time">20:09</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/rpFTAKYeZdiSsHfAuq9tMO4fw1pKSAC2jmcNrWP1HO4GD1QJ5h3o4Oc9jeoHGRaePkFVseqn0g=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">원조 울보가 말아주는 환승연애4 리액션</p>
+                        <div class="video-author">
+                            <p>해피해은 HAEPPY</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 40만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>6일 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/8q6oeWyE4QE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD9UTIXjC6mOnQj_TERLZEBxkQ8Uw">
+                    <div class="video-time">29:57</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/99KQfYto60u07MvTkt0CGk2bBBYTcJv5ZYwZoCimiwTSEwkw1ovxzaj5qWj-F-Ck3OoKza5wXw=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">지금 일본에서 난리난! 26년만에 해결된 나고야 주부 미제살인 사건, 범인은 자수한게 아니다!?</p>
+                        <div class="video-author">
+                            <p>안나의 이야기</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 15만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>1일 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/nmMZvSl-fE0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAb3a2M-Dxy0Su7gsJv1N6hcLoPbA">
+                    <div class="video-time">18:12</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/14-LcU9z8YjX-JKFBhqOK0H2SzJupGEJxtZwHmLXtbcpQQ1-YehNxiWim8SoLCDFEv6j2I-w=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">이렇게 MZ한 마을 이장님 본 사람?🤟 워라밸 철저하게 지키는 98년생 이장님 ㅋㅋ  #유퀴즈</p>
+                        <div class="video-author">
+                            <p>디글 클래식 :Diggle Classic</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 80만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>3개월 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/vt9HZmyDNYQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAFfkK2IFY1n7wsDmDWShrRD01UXQ">
+                    <div class="video-time">30:46</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/ytc/AIdro_mWQEimJUHq5Y-wmqshgIjIklFeJvDpFJBsQq_Og7CKwNY=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">악어가 득실거리는 미국 습지에 생닭을 4일 동안 넣어보겠습니다</p>
+                        <div class="video-author">
+                            <p>헌터퐝</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 85만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>13일 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/PKCCvbDDJic/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCflu-Nyvva7reL8XEhbXMYhgHoPA">
+                    <div class="video-time">19:26</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/jL5zONefgk9GUvBOwhgXdAGtczbNJiqMIBhOpRaTukq8ibRUqzL1KQ9OXVyWmMhwKaSj_UTekg=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">[#알쓸인잡] 태어나면서부터 공감의 의미를 모르는 사이코패스, 사랑받은 사이코패스는 어떻게 클까?😯 | #티전드</p>
+                        <div class="video-author">
+                            <p>tvN D ENT</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 25만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>7일 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/Hlmyl0rumTU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCPO45KRq44xoBqqsPsfYsYv_mYjg">
+                    <div class="video-time">27:57</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/ytc/AIdro_l2dPj4s4Mx0qh3CarWH48OAAJ9Hxb7Hl8-crZSnFE8zA=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">해원이랑 아무말 대잔치 [찰수다 ep.3] (Eng sub)</p>
+                        <div class="video-author">
+                            <p>찰스엔터</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 137만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>13일 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/kc8Eoe9Ix8k/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA4EkhckCmDULwhzRFbkCo1fx6TEA">
+                    <div class="video-time">36:44</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/5s-5NRT3Xf_l4lis-ezmSWnRhi_K5vvwd0crJ4NSqNJw77IU0hz-1_f1f3d_l4bayidRrM_D=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">악플읽기6탄❤️‍🔥피지컬100은 무섭지만 티비조씨는 초살낸다는 지옥남자</p>
+                        <div class="video-author">
+                            <p>TV JOSIS티비조씨</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 5.6만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>2일 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="video-preview">
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="https://i.ytimg.com/vi/R_S9Q9yjFoU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBUG82q64f2tPH9nxS6_6OFMZ2lnQ">
+                    <div class="video-time">16:48</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="video-author">
+                        <img class="profile-picture" src="https://yt3.ggpht.com/bDBBxlTUsRxOmEaacYayDcGFclJlVYLq-cUQ8gLxx9YsrllwQpFu3iy45w7Ph5ZgKP7oFX1u=s68-c-k-c0x00ffffff-no-rj">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">잘생긴 남자들의 쇼핑</p>
+                        <div class="video-author">
+                            <p>엄지렐라 Umjirella</p>
+                        </div>
+                        <div class="video-stats">
+                            <p>조회수 41만회</p>
+                            <span class="video-stats-delimiter"> • </span>
+                            <p>4일 전</p>
+                        </div>
+                    </div>
+                    <svg class="video-more" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="5" r="1.5"></circle>
+                        <circle cx="12" cy="12" r="1.5"></circle>
+                        <circle cx="12" cy="19" r="1.5"></circle>
+                    </svg>
+                </div>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
+
