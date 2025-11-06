@@ -4,8 +4,113 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=\, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+    <link rel="stylesheet" href="styles/video.css">
 </head>
 <body>
+     <header class="header">
+    <div class="left-section">
+       <img class="hamberger-menu" src="assets/icons/hamburger-menu.svg"> 
+        <img class="youtube-logo" src="assets/icons/youtube-logo.svg">
+        </div>
+        <div class="mid-section">
+            <input class="search-bar" type="text" placeholder="Search">
+            <button class="search-button">
+                <img class="search-icon" src="assets/icons/search.svg">
+                <div class="tooltip">Search</div>
+            </button>
+            <button class="voice-search-button">
+                <img class="voice-search-icon" src="assets/icons/voice-search-icon.svg">
+                <div class="tooltip"> Search with your voice</div>
+            </button>
+        </div>
+        <div class="right-section">
+            <div class="upload-icon-container">
+                <img class="upload-icon" src="assets/icons/upload.svg">
+                <div class="tooltip">Create</div>
+            </div>
+            <img class="youtube-apps-icon" src="assets/icons/youtube-apps.svg">
+            <div class="notifications-icon-container">
+                <img class="notifications-icon" src="assets/icons/notifications.svg">
+                <div class="notifications-count">1</div>
+            </div>
+            <img class="current-user-picture" src="assets/images/avatars/avatar-1.png">
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <div class="sidebar-link">
+            <img src="assets/icons/home.svg">
+            <div>home</div>
+        </div>
+         <div class="sidebar-link">
+            <img src="assets/icons/explore.svg">
+            <div>explore</div>
+        </div>
+         <div class="sidebar-link">
+            <img src="assets/icons/subscriptions.svg">
+            <div>subscriptions</div>
+        </div>
+         <div class="sidebar-link">
+            <img src="assets/icons/originals.svg">
+            <div>originals</div>
+        </div>
+         <div class="sidebar-link">
+            <img src="assets/icons/youtube-music.svg">
+            <div>youtube-music</div>
+        </div>
+         <div class="sidebar-link">
+            <img src="assets/icons/library.svg">
+            <div>library</div>
+        </div>
+    </nav>
     
+    <main>
+        <section class="video-grid" id="video-grid"></section>
+          
+        </section>
+    </main>
+ <script>
+        // 비디오 데이터를 동적으로 생성
+        const videos = Array(8).fill(null).map(() => ({
+            title: `제목입니다`,
+            author: `아이디`,
+            views: '3 videos',
+            time: '6개월 전',
+            duration: '7:28'
+        }));
+
+        // 비디오 카드 렌더링
+        const videoGrid = document.getElementById('video-grid');
+        videos.forEach(video => {
+            const card = document.createElement('div');
+            card.className = 'video-preview';
+            card.innerHTML = `
+                <div class="thumbnail-row">
+                    <img class="thumbnail" src="assets/images/thumbnails/thumbnail-1.jpeg">
+                    <div class="video-time">${video.duration}</div>
+                </div>
+                <div class="video-info-grid">
+                    <div class="channel-picture">
+                        <img class="profile-picture" src="assets/images/avatars/avatar-1.png">
+                    </div>
+                    <div class="video-info">
+                        <p class="video-title">
+                            ${video.title}
+                        </p>
+                        <p class="video-author">
+                            ${video.author}
+                        </p>
+                        <p class="video-starts">
+                             ${video.views} · ${video.time}
+                        </p>
+                    </div>
+                
+            `;
+            videoGrid.appendChild(card);
+        });
+    </script>
 </body>
 </html>
